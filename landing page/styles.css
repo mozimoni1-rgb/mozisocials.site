@@ -1,0 +1,111 @@
+/* Base styles */
+
+body {
+  margin: 0;
+  padding: 10px;
+  background-image: url("bk.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: scroll;
+  overflow-x: hidden;
+  font-family: sans-serif;
+  color: white;
+}
+
+.two-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.left, .right {
+  flex: 1;
+  min-width: 0; /* important to prevent overflow */
+  text-align: left;
+}
+
+/* Headings */
+h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+h4 {
+  font-size: 20px;
+  margin-top: 16px;
+}
+
+h5 {
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+/* Buttons / CTA */
+.cta-box {
+  background-color: red;
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.cta-button,
+.cta-box a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* List styling */
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  margin-bottom: 8px;
+}
+
+/* Responsive / Mobile (max width 768px) */
+@media (max-width: 768px) {
+  .two-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .left, .right {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  h4 {
+    font-size: 18px;
+  }
+
+  h5 {
+    font-size: 14px;
+  }
+
+  .cta-box {
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+  }
+
+  .cta-box a {
+    width: 100%;
+  }
+}
+h1, h2, h3, h4, h5, h6 {
+    color: #000;
+}
